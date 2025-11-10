@@ -1,0 +1,1 @@
+# ProyectoParadigmas2Frontend_GrupoAlvaro
